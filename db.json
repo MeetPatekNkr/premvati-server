@@ -1,0 +1,17 @@
+{
+  "menuItems": [
+    {
+      "id": "ba7bdb98-e25a-45d1-8d75-652a6be39616",
+      "name": "Thali",
+      "description": "",
+      "price": 120,
+      "totalStock": 2000,
+      "remainingStock": 2000,
+      "category": "Thali",
+      "emoji": "🍽",
+      "isAvailableToday": true
+    }
+  ],
+  "orders": [],
+  "tokens": []
+}
